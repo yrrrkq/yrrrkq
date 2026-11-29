@@ -59,17 +59,22 @@
 ### KoMaP 공모전 — 고탄성 알루미늄 합금 현미경 이미지 상 분할
 <sub>팀 Al13</sub>
 
-광학현미경 이미지를 4개 상(Al · Al3Ni · Primary Si · Eutectic Si)으로 나누는 과제. 데이터는 학습 70장뿐인 **소규모 데이터** 환경입니다.
-
 <table>
-<tr><td width="110" align="center"><b>접근</b></td><td>팀의 U²-Net 앙상블(검증 80.03%)을 먼저 그대로 재현한 뒤, <b>오류를 상·해상도·경계별로 쪼개 분석</b></td></tr>
-<tr><td width="110" align="center"><b>발견</b></td><td>틀린 픽셀의 76.6%가 상 경계 위에 있고, 이미지 해상도에 따라 잘 맞는 모델이 다름</td></tr>
-<tr><td width="110" align="center"><b>개선</b></td><td>이미지 해상도에 따라 다른 모델 묶음을 쓰는 <b>해상도 인지 라우팅</b> + Si 상 투표 보정</td></tr>
-<tr><td width="110" align="center"><b>결과</b></td><td>검증 mIoU <b>80.03% → 80.63%</b> (주최 측 참고 기준 약 75%) · 외부 데이터·사전학습 가중치 없이</td></tr>
-<tr><td width="110" align="center"><b>기술</b></td><td>PyTorch, U²-Net, 앙상블 · TTA, Kaggle GPU(T4 ×2)</td></tr>
-</table>
+<tr>
+<td width="48%"><img src="assets/komap-prediction.png" alt="KoMaP 현미경 이미지, 정답, 예측 비교"></td>
+<td>
 
-실험마다 "확인된 사실 / 가설 / 오류 분석"을 따로 기록하며 진행했습니다.
+광학현미경 이미지를 4개 상(Al · Al3Ni · Primary Si · Eutectic Si)으로 나누는 과제. 학습 데이터 70장, **외부 데이터와 사전학습 없이** 진행
+
+**내가 한 일**
+- 데이터 분석으로 병목 확인: 폭 약 2px의 가는 Eutectic Si가 축소 과정에서 사라지고, 오류의 86.6%가 상 경계 2px 이내에 몰림
+- 원인 하나씩 바꿔 검증하며 6단계 개선 → 검증 mIoU **76.44% → 80.63%** (주최 측 참고 기준 약 75%)
+- Si 덩어리 단위 투표 보정, 이미지 해상도별 앙상블 배정
+- 검증 데이터에 맞춰지는 것을 막기 위해 한 장씩 빼고 다시 검증해 후처리 채택 여부 판단
+
+</td>
+</tr>
+</table>
 
 ### 해수 기록으로 산호 백화 예측하기
 
