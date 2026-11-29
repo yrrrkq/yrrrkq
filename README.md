@@ -1,18 +1,33 @@
 <div align="center">
 
-# 안녕하세요, 김유림입니다 👋
+<br>
 
-**AI와 데이터로 금융·보안 문제를 푸는 서비스를 만들고,<br>만든 것을 숫자로 재서 검증하는 개발자입니다.**
+<h1>김유림</h1>
+
+<h3>만들고, 재고, 고칩니다.</h3>
+
+금융과 보안의 문제를 AI로 풀고, 그 결과를 숫자로 증명합니다.
 
 <br>
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+<table>
+<tr>
+<td align="center" width="200"><h3>80.63%</h3><sub>합금 현미경 이미지 분할 mIoU<br>학습 데이터 70장</sub></td>
+<td align="center" width="200"><h3>37 / 37</h3><sub>내부망 접속 차단 테스트 통과<br>SafeShield</sub></td>
+<td align="center" width="200"><h3>2,293건</h3><sub>재무 위험 예측 학습 데이터<br>금사통</sub></td>
+<td align="center" width="200"><h3>4% → 42%</h3><sub>산호 백화 "없음" 재현율 개선<br>해수 기록 프로젝트</sub></td>
+</tr>
+</table>
+
+<br>
+
+<img src="https://img.shields.io/badge/Python-1F2937?style=flat-square&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/JavaScript-1F2937?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript">
+<img src="https://img.shields.io/badge/Node.js-1F2937?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+<img src="https://img.shields.io/badge/FastAPI-1F2937?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI">
+<img src="https://img.shields.io/badge/PyTorch-1F2937?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch">
+<img src="https://img.shields.io/badge/scikit--learn-1F2937?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn">
+<img src="https://img.shields.io/badge/Docker-1F2937?style=flat-square&logo=docker&logoColor=white" alt="Docker">
 
 </div>
 
@@ -30,7 +45,7 @@
 
 ## 대표 프로젝트
 
-### 📰 금사통 — 온톨로지 기반 금융 이해력 지원 에이전트
+### 금사통 — 온톨로지 기반 금융 이해력 지원 에이전트
 <sub>Team NodeFi · 제4회 대한민국 청년 인재 양성 프로젝트 iM:POSSIBLE Challenger</sub>
 
 <table>
@@ -52,7 +67,7 @@
 </tr>
 </table>
 
-### 🛡️ SafeShield — AI 샌드박스 + 블록체인 기반 스미싱 탐지·검증 시스템
+### SafeShield — AI 샌드박스 + 블록체인 기반 스미싱 탐지·검증 시스템
 
 <table>
 <tr>
@@ -73,7 +88,7 @@
 </tr>
 </table>
 
-### 🔬 KoMaP 공모전 — 고탄성 알루미늄 합금 현미경 이미지 상 분할
+### KoMaP 공모전 — 고탄성 알루미늄 합금 현미경 이미지 상 분할
 <sub>팀 Al13</sub>
 
 광학현미경 이미지를 4개 상(Al · Al3Ni · Primary Si · Eutectic Si)으로 나누는 과제. 데이터는 학습 70장뿐인 **소규모 데이터** 환경입니다.
@@ -88,7 +103,7 @@
 
 실험마다 "확인된 사실 / 가설 / 오류 분석"을 따로 기록하며 진행했습니다.
 
-### 🪸 해수 기록으로 산호 백화 예측하기
+### 해수 기록으로 산호 백화 예측하기
 
 수온·pH·해양열파 같은 **해수 관측 기록**으로 산호 백화가 일어날지 예측하고, 어떤 요인이 영향을 주는지 해석한 머신러닝 프로젝트
 
@@ -103,7 +118,7 @@
 
 [저장소 보기 →](https://github.com/yrrrkq/modeling)
 
-### 🌏 Finance Compass — 유학생 생활비 송금·환전 앱 (XRPL)
+### Finance Compass — 유학생 생활비 송금·환전 앱 (XRPL)
 <sub>팀 Xfer · 백엔드 담당</sub>
 
 해외 유학생의 생활비 충전, 자동 환전, 여러 통화 보관, 소비 증빙 리포트를 XRPL 블록체인 위에서 처리하는 앱
