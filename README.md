@@ -1,0 +1,118 @@
+<div align="center">
+
+# 안녕하세요, 김유림입니다 👋
+
+**AI와 데이터로 금융·보안 문제를 푸는 서비스를 만들고,<br>만든 것을 숫자로 재서 검증하는 개발자입니다.**
+
+<br>
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+</div>
+
+---
+
+## 한눈에 보기
+
+<table>
+<tr><td width="130" align="center"><b>관심 분야</b></td><td>금융 서비스 · 보안 · 머신러닝 / 딥러닝 · 블록체인</td></tr>
+<tr><td width="130" align="center"><b>일하는 방식</b></td><td>기능을 만드는 데서 끝내지 않고 <b>평가셋을 직접 만들어 성능을 재고</b>, 약점을 찾아 고친 뒤 <b>배포까지</b> 가져갑니다</td></tr>
+<tr><td width="130" align="center"><b>주요 경험</b></td><td>AI 금융 기사 통역 서비스 개발·배포 · 피싱 탐지 시스템 평가와 보안 강화 · 재료 현미경 이미지 분할 공모전 · 블록체인 송금 앱 백엔드</td></tr>
+</table>
+
+---
+
+## 대표 프로젝트
+
+### 📰 금사통 — 온톨로지 기반 금융 이해력 지원 에이전트
+<sub>Team NodeFi · 제4회 대한민국 청년 인재 양성 프로젝트 iM:POSSIBLE Challenger</sub>
+
+<table>
+<tr>
+<td width="48%"><img src="https://raw.githubusercontent.com/yrrrkq/GEUMSATONG/main/docs/images/demo-preview.gif" alt="금사통 화면 미리보기"></td>
+<td>
+
+기사 주소 하나로 **내 수준에 맞는 용어 설명**, **원인→결과 흐름도**, **DART 공시 재무 데이터**, **다음 분기 재무 위험 예측**까지 보여 주는 웹 서비스
+
+**내가 한 일**
+- 웹 서비스 전체 개발 (Node.js · Express, 화면)
+- LLM 한 번 호출로 초급·중급·고급 설명 동시 생성
+- 위험 예측 모델: 71개 기업 2,293건, LightGBM, 목적이 다른 **2단계 경보** 설계
+- Node + Python을 한 이미지로 묶어 **Docker · Railway 배포**
+
+[저장소 보기 →](https://github.com/yrrrkq/GEUMSATONG)
+
+</td>
+</tr>
+</table>
+
+### 🛡️ SafeShield — AI 샌드박스 + 블록체인 기반 스미싱 탐지·검증 시스템
+
+<table>
+<tr>
+<td width="48%"><img src="https://github.com/user-attachments/assets/718edbe5-f6d5-4b6f-be43-1daefc58b901" alt="SafeShield 데모"></td>
+<td>
+
+의심 URL을 AI 샌드박스에서 분석하고, 탐지된 위협을 블록체인에 올려 여러 검증자가 확정하는 시스템
+
+**내가 한 일**
+- 헷갈리는 정상 문자까지 넣은 **평가셋 110건**을 직접 만들어 측정
+  → 기존 키워드 방식의 **스미싱 탐지율 26.7%** 라는 약점을 숫자로 확인
+- 분석 서버가 내부망에 접속하지 못하게 막는 **보안 장치** 구현 — 차단 테스트 **37/37 통과**
+- 빠진 의존성 때문에 AI가 조용히 꺼지던 문제 수정
+
+[저장소 보기 →](https://github.com/yrrrkq/SafeShield)
+
+</td>
+</tr>
+</table>
+
+### 🔬 KoMaP 공모전 — 고탄성 알루미늄 합금 현미경 이미지 상 분할
+<sub>팀 Al13</sub>
+
+광학현미경 이미지를 4개 상(Al · Al3Ni · Primary Si · Eutectic Si)으로 나누는 과제. 데이터는 학습 70장뿐인 **소규모 데이터** 환경입니다.
+
+| | |
+|---|---|
+| **접근** | 팀의 U²-Net 앙상블(검증 80.03%)을 먼저 그대로 재현한 뒤, **오류를 상·해상도·경계별로 쪼개 분석** |
+| **발견** | 틀린 픽셀의 76.6%가 상 경계 위에 있고, 이미지 해상도에 따라 잘 맞는 모델이 다름 |
+| **개선** | 이미지 해상도에 따라 다른 모델 묶음을 쓰는 **해상도 인지 라우팅** + Si 상 투표 보정 |
+| **결과** | 검증 mIoU **80.03% → 80.63%** (주최 측 참고 기준 약 75%) · 외부 데이터·사전학습 가중치 없이 |
+| **기술** | PyTorch, U²-Net, 앙상블 · TTA, Kaggle GPU(T4 ×2) |
+
+실험마다 "확인된 사실 / 가설 / 오류 분석"을 따로 기록하며 진행했습니다.
+
+### 🌏 Finance Compass — 유학생 생활비 송금·환전 앱 (XRPL)
+<sub>팀 Xfer · 백엔드 담당</sub>
+
+해외 유학생의 생활비 충전, 자동 환전, 여러 통화 보관, 소비 증빙 리포트를 XRPL 블록체인 위에서 처리하는 앱
+
+- **기술**: FastAPI · PostgreSQL · SQLAlchemy · xrpl-py · React Native(Expo) · Docker
+- [저장소 보기 →](https://github.com/yrrrkq/XRPL_Project)
+
+---
+
+## 공부 기록
+
+| 저장소 | 내용 |
+|---|---|
+| [modeling](https://github.com/yrrrkq/modeling) | 해수 온도 누적 지표(DHW)로 **산호 백화 심각도 예측** (랜덤 포레스트, SHAP 해석), 신경망·CNN 기초 실습 |
+
+---
+
+## 기술 스택
+
+| 구분 | 사용해 본 기술 |
+|---|---|
+| 언어 | Python, JavaScript |
+| 백엔드 | Node.js · Express, FastAPI |
+| 프론트엔드 | HTML · CSS · JavaScript |
+| AI · 데이터 | PyTorch, scikit-learn, LightGBM, XGBoost, pandas, SHAP |
+| LLM | Groq(Llama 3.3 70B), Google Gemini |
+| 데이터베이스 · 배포 | PostgreSQL, Docker, Railway, Kaggle · Colab GPU |
